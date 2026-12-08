@@ -4,11 +4,11 @@ layout: page
 ---
 ![Profile Image]({% if site.external-image %}{{ site.picture }}{% else %}{{ site.url }}/{{ site.picture }}{% endif %})
 
-<p>Hi, I'm Sabrina Sousa! I'm a recent <strong>mechatronics engineering</strong> graduate from <em>McMaster University</em>.</p>
+<p>Hi, I'm Sabrina Sousa! I have a bachelor's degree in <strong>mechatronics engineering</strong> from <em>McMaster University</em> and I'm working on obtaining a master's in <strong>cybersecurity and threat intelligence</strong> from the <em>University of Guelph</em>.</p>
 
 <p>Driven by a lifelong curiosity for science, mathematics, and technology, I’ve always been drawn to the challenges and creativity that engineering offers. I’m a fast learner who thrives on solving problems and learning new things!</p>
 
-<p>I'm currently seeking career opportunities in software development, with a particular interest in <strong>cybersecurity</strong>, <strong>computer networks</strong>, and <strong>quantum computing!</strong> Feel free to explore my resume for details on my past work experience or browse my skills and projects below.</p>
+<p>I'm currently seeking career opportunities as a cybersecurity analyst, with a particular interest in <strong>incident response</strong>, <strong>digital forensics</strong>, <strong>cryptography</strong>, <strong>post quantum cryptography</strong>, and more! Feel free to explore my resume for details on my past work experience or browse my skills and projects below.</p>
 
 <h2>Skills</h2>
 
@@ -40,7 +40,9 @@ layout: page
 <h2>Projects</h2>
 
 <ul>
-	<li><a href="https://sabrinavsousa.me/eyecan/">Eye Can</a></li>
+	<li><a href="https://sabrinavsousa.me/pqcreport/">Post Quantum Cryptography Report</a></li>
+	<li><a href="https://sabrinavsousa.me/eyecan/">EyeCan Capstone Project</a></li>
+	<li><a href="https://sabrinavsousa.me/securecounts/">Secure Counts Web App</a></li>
 </ul>
 
 <h2>Languages</h2>
@@ -48,5 +50,5 @@ layout: page
 <ul class="skill-list">
 	<li>English</li>
 	<li>French</li>
-	<li>Learning Portuguese and Japanese!</li>
+	<li>Learning Portuguese, Spanish and Japanese!</li>
 </ul>
