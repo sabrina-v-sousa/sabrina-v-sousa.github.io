@@ -33,10 +33,14 @@ author: sabrinasousa
     <figcaption class="caption" style="margin-bottom: 24px;">Secure Counts Upload Page</figcaption>
 </figure>
 
+<br>
+
 <figure>
     <img src="/assets/images/securecountsvideo.png" alt="Secure Counts Video Conferencing" align="middle" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
     <figcaption class="caption" style="margin-bottom: 24px;">Secure Counts Video Conferencing</figcaption>
 </figure>
+
+<br>
 
 <figure>
     <img src="/assets/images/securecountsevidence.png" alt="Secure Counts Evidence Page" align="middle" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
