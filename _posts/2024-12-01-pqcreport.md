@@ -30,7 +30,7 @@ author: sabrinasousa
 
 <p>I also did a presentation on post quantum cryptography in my masters program in January 2026 which focused on the same NIST PQC algorithmns as the report above.<br></p>
 
-<iframe src="https://canva.link/tgisz5sbjwkwait"  
+<iframe src="https://www.canva.com/design/DAHdWObul9c/cj5Olp8JXweArBb8Q4ju_w/view"  
     width="810"
     height="440"
     frameborder="0"
@@ -39,9 +39,18 @@ author: sabrinasousa
     webkitallowfullscreen="true">
 </iframe>
 
+<div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%;
+ padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
+ border-radius: 8px; will-change: transform;">
+  <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+    src="https://www.canva.com/design/DAHdWObul9c/cj5Olp8JXweArBb8Q4ju_w/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe>
+</div>
+<a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHdWObul9c&#x2F;cj5Olp8JXweArBb8Q4ju_w&#x2F;view?utm_content=DAHdWObul9c&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">POST QUANTUM COMPUTING</a>
+
 ### Dilithium
 
-<p>NIST released three PQC standards in 2024 based on three algorithms. The first is **CRYSTALS Dilithium** which is a lattice-based signature scheme that relies on the difficulty of finding short vectors in lattices.<br></p>
+<p>NIST released three PQC standards in 2024 based on three algorithms. The first is the <strong>CRYSTALS Dilithium algorithm</strong> which is a lattice-based signature scheme that relies on the difficulty of finding short vectors in lattices.<br></p>
 
 #### There are 3 main components: 
 <p>1. First a key generation algorithm generates a matrix, A of polynomial entries and then samples random secret key vectors. The second part of the public key, t is computed using the secret key vectors.</p>
@@ -52,7 +61,7 @@ author: sabrinasousa
 
 ### Kyber
 
-<p>The next algorithm was the **CRYSTALS Kyber** algorithm. This particular algorithm has contributions from a Canadian professor from the University of Waterloo, Dr. John Shanck. This algorithm is a public key encryption scheme with a similar lattice and hash approach to the Dilithium algorithm. It is a lattice based key encapsulation mechanism.<br></p>
+<p>The next algorithm was the <strong>CRYSTALS Kyber algorithm</strong>. This particular algorithm has contributions from a Canadian professor from the University of Waterloo, Dr. John Shanck. This algorithm is a public key encryption scheme with a similar lattice and hash approach to the Dilithium algorithm. It is a lattice based key encapsulation mechanism.<br></p>
 
 #### There are again 3 main components:
 <p>1. The key generation generates a matrix of polynomial entries which are compressed for the public key and randomly sampled for the secret key.</p>
@@ -63,7 +72,7 @@ author: sabrinasousa
 
 ### Sphincs+
 
-<p>The third released standard was based on the **Sphincs+ algorithm** which is a stateless, hash-based signature framework. The hash-based signatures it creates are constructed using a Merkle tree where the one-time signature key pairs form leaf nodes which are randomly selected. SPHINCS+ uses a hypertree which is a tree of trees linked together with one-time signatures. The hypertree structure ensures there are enough leaf nodes that the same one isn't selected while still being a manageable size.<br></p>
+<p>The third released standard was based on the <strong>Sphincs+ algorithm</strong> which is a stateless, hash-based signature framework. The hash-based signatures it creates are constructed using a Merkle tree where the one-time signature key pairs form leaf nodes which are randomly selected. SPHINCS+ uses a hypertree which is a tree of trees linked together with one-time signatures. The hypertree structure ensures there are enough leaf nodes that the same one isn't selected while still being a manageable size.<br></p>
 
 <p>The benefits are the high levels of security for more niche situations such as when a signature must be valid for decades and there's no risk of the signature being reused, but it is very slow and has very large signatures.<br></p>
 
