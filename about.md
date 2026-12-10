@@ -42,6 +42,7 @@ layout: page
 <ul>
 	<li><a href="https://sabrinavsousa.me/pqcreport/">Post Quantum Cryptography Report</a></li>
 	<li><a href="https://sabrinavsousa.me/eyecan/">EyeCan Capstone Project</a></li>
+	<li><a href="https://sabrinavsousa.me/aiphishingreport/">AI in Social Engineering Attacks and Scams</a></li>
 	<li><a href="https://sabrinavsousa.me/securecounts/">Secure Counts Web App</a></li>
 </ul>
 
