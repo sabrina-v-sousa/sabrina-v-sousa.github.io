@@ -30,15 +30,6 @@ author: sabrinasousa
 
 <p>I also did a presentation on post quantum cryptography in my masters program in January 2026 which focused on the same NIST PQC algorithmns as the report above.<br></p>
 
-<iframe src="https://www.canva.com/design/DAHdWObul9c/cj5Olp8JXweArBb8Q4ju_w/view"  
-    width="810"
-    height="440"
-    frameborder="0"
-    allowfullscreen="true"
-    mozallowfullscreen="true"
-    webkitallowfullscreen="true">
-</iframe>
-
 <div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%;
  padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
  border-radius: 8px; will-change: transform;">
